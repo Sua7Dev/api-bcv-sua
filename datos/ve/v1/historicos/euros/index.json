@@ -2536,5 +2536,17 @@
     "valor": 1152.74479,
     "fecha": "2026-12-02",
     "moneda": "EUR"
+  },
+  {
+    "fuente": "oficial",
+    "valor": 1.014,
+    "fecha": "2026-12-03",
+    "moneda": "EUR"
+  },
+  {
+    "fuente": "paralelo",
+    "valor": 1162.905708,
+    "fecha": "2026-12-03",
+    "moneda": "EUR"
   }
 ]
