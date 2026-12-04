@@ -1036,5 +1036,11 @@
     "valor": 1.014,
     "fecha": "2026-12-03",
     "moneda": "EUR"
+  },
+  {
+    "fuente": "oficial",
+    "valor": 1.012,
+    "fecha": "2026-12-04",
+    "moneda": "EUR"
   }
 ]
