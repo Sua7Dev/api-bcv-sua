@@ -2,17 +2,17 @@
   {
     "fuente": "oficial",
     "nombre": "Oficial",
-    "valor": 935.4819,
-    "fechaActualizacion": "2026-12-04T00:00:00.000Z",
-    "valorAnterior": 934.2954,
-    "fechaAnterior": "2026-12-03T00:00:00.000Z"
+    "valor": 936.3518,
+    "fechaActualizacion": "2026-12-07T00:00:00.000Z",
+    "valorAnterior": 935.4819,
+    "fechaAnterior": "2026-12-04T00:00:00.000Z"
   },
   {
     "fuente": "paralelo",
     "nombre": "Paralelo",
-    "valor": 1082.59739,
-    "fechaActualizacion": "2026-12-04T22:06:51.438Z",
-    "valorAnterior": 1075.074929,
-    "fechaAnterior": "2026-12-03T04:09:18.075Z"
+    "valor": 1073.685292,
+    "fechaActualizacion": "2026-12-07T11:22:56.358Z",
+    "valorAnterior": 1084.093885,
+    "fechaAnterior": "2026-12-06T20:07:11.593Z"
   }
 ]
