@@ -2168,5 +2168,10 @@
     "fuente": "oficial",
     "valor": 937.3539,
     "fecha": "2026-12-09"
+  },
+  {
+    "fuente": "paralelo",
+    "valor": 1080.821493,
+    "fecha": "2026-12-09"
   }
 ]
