@@ -2692,5 +2692,11 @@
     "valor": 1.006,
     "fecha": "2026-12-18",
     "moneda": "EUR"
+  },
+  {
+    "fuente": "paralelo",
+    "valor": 1154.800509,
+    "fecha": "2026-12-18",
+    "moneda": "EUR"
   }
 ]
