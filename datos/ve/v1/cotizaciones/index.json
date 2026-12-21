@@ -2,19 +2,19 @@
   {
     "fuente": "oficial",
     "nombre": "Dólar",
-    "valor": 940.7704,
-    "fechaActualizacion": "2026-12-18T00:00:00.000Z",
-    "valorAnterior": 939.9151,
-    "fechaAnterior": "2026-12-17T00:00:00.000Z",
+    "valor": 947.4028,
+    "fechaActualizacion": "2026-12-21T00:00:00.000Z",
+    "valorAnterior": 940.7704,
+    "fechaAnterior": "2026-12-18T00:00:00.000Z",
     "moneda": "USD"
   },
   {
     "fuente": "oficial",
     "nombre": "Euro",
-    "valor": 1.006,
-    "fechaActualizacion": "2026-12-18T00:00:00.000Z",
-    "valorAnterior": 1.005,
-    "fechaAnterior": "2026-12-17T00:00:00.000Z",
+    "valor": 1.011,
+    "fechaActualizacion": "2026-12-21T00:00:00.000Z",
+    "valorAnterior": 1.006,
+    "fechaAnterior": "2026-12-18T00:00:00.000Z",
     "moneda": "EUR"
   }
 ]
