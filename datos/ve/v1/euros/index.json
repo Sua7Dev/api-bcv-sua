@@ -2,19 +2,19 @@
   {
     "fuente": "oficial",
     "nombre": "Euro",
-    "valor": 1.012,
-    "fechaActualizacion": "2026-12-28T00:00:00.000Z",
-    "valorAnterior": 1.015,
-    "fechaAnterior": "2026-12-23T00:00:00.000Z",
+    "valor": 1.013,
+    "fechaActualizacion": "2026-12-29T00:00:00.000Z",
+    "valorAnterior": 1.012,
+    "fechaAnterior": "2026-12-28T00:00:00.000Z",
     "moneda": "EUR"
   },
   {
     "fuente": "paralelo",
     "nombre": "Paralelo",
-    "valor": 1176.097634,
-    "fechaActualizacion": "2026-12-28T20:40:35.827Z",
-    "valorAnterior": 1179.272927,
-    "fechaAnterior": "2026-12-27T21:18:26.347Z",
+    "valor": 1166.584481,
+    "fechaActualizacion": "2026-12-29T12:08:23.185Z",
+    "valorAnterior": 1176.097634,
+    "fechaAnterior": "2026-12-28T20:40:35.827Z",
     "moneda": "EUR"
   }
 ]
