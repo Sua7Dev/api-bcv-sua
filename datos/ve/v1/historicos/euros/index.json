@@ -2814,6 +2814,12 @@
     "moneda": "EUR"
   },
   {
+    "fuente": "paralelo",
+    "valor": 1172.959394,
+    "fecha": "2027-01-01",
+    "moneda": "EUR"
+  },
+  {
     "fuente": "oficial",
     "valor": 1.009,
     "fecha": "2027-01-04",
